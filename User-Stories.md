@@ -14,18 +14,22 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 - Grouped by **persona**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2
 - Grouped by **SOW line item**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/3
 
-# Stories
-
-_Exported to Markdown on 2023-09-26._
-
-## User Personae
+# User Personae
 
 | Persona | Description |
 | ------- | ----------- |
 | Indy | Integration developer, e.g. GMS, data aggregator, or strongly-technical foundation |
-| Nina | asdf |
-| Nina | asdf |
-| Nina | asdf |
-| Nina | asdf |
+| Nina | Executive at a changemaker |
+| Grace | Grant manager for a changemaker |
+| Kathryn | Program director at a foundation |
+| Addy | Donor advisor |
+| Marty | IT staff at a foundation (e.g., MacArthur) |
+| Fraz | Moderator / data admin of PDC |
+| JD | Developer / maintainer / sysadmin of the PDC |
+| Rita | Researcher |
+
+# User Stories
+
+_Exported to Markdown on 2023-09-26._
 
 TBD…
