@@ -1,6 +1,4 @@
-# User Stories
-
-## Introduction
+# Introduction
 
 User stories assist the development process by describing how a given **user persona** wants to use the system to fulfill a **functional need**.
 
@@ -16,6 +14,6 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 - Grouped by **persona**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2
 - Grouped by **SOW line item**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/3
 
-## Stories as of 2023-09-26
+# Stories as of 2023-09-26
 
 TBD…
