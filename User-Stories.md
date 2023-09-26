@@ -18,4 +18,14 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 
 _Exported to Markdown on 2023-09-26._
 
+## User Personae
+
+| Persona | Description |
+| ------- | ----------- |
+| Indy | Integration developer, e.g. GMS, data aggregator, or strongly-technical foundation |
+| Nina | asdf |
+| Nina | asdf |
+| Nina | asdf |
+| Nina | asdf |
+
 TBD…
