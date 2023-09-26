@@ -17,7 +17,7 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 # User Personae
 
 | Persona | Description |
-| ------- | ----------- |
+| :------ | :---------- |
 | Indy | Integration developer, e.g. GMS, data aggregator, or strongly-technical foundation |
 | Nina | Executive at a changemaker |
 | Grace | Grant manager for a changemaker |
