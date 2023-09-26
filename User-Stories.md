@@ -14,6 +14,8 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 - Grouped by **persona**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2
 - Grouped by **SOW line item**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/3
 
-# Stories as of 2023-09-26
+# Stories
+
+_Exported to Markdown on 2023-09-26._
 
 TBD…
