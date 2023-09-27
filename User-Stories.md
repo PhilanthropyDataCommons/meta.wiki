@@ -32,7 +32,6 @@ The development team tracks the stories as [issues on the `meta` repository labe
 
 | Story | Issue | Phase | Phase 2 SOW Line Item |
 | :---- | :---- | :---- | :-------------------- |
-| As an anonymous user, I would like to sign up for basic user access to the PDC without an invitation or requesting approval. | [#86](https://github.com/PhilanthropyDataCommons/meta/issues/86) | Future Phase | |
 | As Nina, while not yet registered, I would like to see if my organization is in the PDC by searching common non-private fields (e.g., EIN, organization name, more TBD). | [#7](https://github.com/PhilanthropyDataCommons/meta/issues/7) | Phase 2 | 1. Access control |
 | As Nina, while not yet registered, I would like to begin my PDC registration journey by "claiming" an organization that I find and entering my email address to request an account. | [#8](https://github.com/PhilanthropyDataCommons/meta/issues/8) | Phase 2 | 5. Self-service user management |
 | As Nina, while registered but not linked to an org, I want to see basic data in the PDC about all organizations. | [#10](https://github.com/PhilanthropyDataCommons/meta/issues/10) | Phase 2 | 1. Access control |
@@ -150,3 +149,4 @@ The development team tracks the stories as [issues on the `meta` repository labe
 | As Rita, I want to download the entire PDC data set (to which I have access) to perform my own offline analysis. | [#113](https://github.com/PhilanthropyDataCommons/meta/issues/113) | Future Phase | |
 | As Marty, I want evidence that PDC data is secure and only accessibile by authorized people or machines, for auditing and compliance purposes. | [#109](https://github.com/PhilanthropyDataCommons/meta/issues/109) | Future Phase | |
 | As Marty, I want to grant people access to the PDC using my existing SSO/authentication platform. | [#110](https://github.com/PhilanthropyDataCommons/meta/issues/110) | Future Phase | |
+| As an anonymous user, I would like to sign up for basic user access to the PDC without an invitation or requesting approval. | [#86](https://github.com/PhilanthropyDataCommons/meta/issues/86) | Future Phase | |
