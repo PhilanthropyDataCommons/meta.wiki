@@ -8,7 +8,7 @@ Each persona represents a type of user, and is given a name — for example, "Ka
 
 The development team tracks the stories as [issues on the `meta` repository labeled "User Story"](https://github.com/PhilanthropyDataCommons/meta/issues?q=is%3Aopen+is%3Aissue+label%3A%22User+Story%22) and manages them via [a GitHub Project called "User Stories"](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/1). You can discuss individual stories on their respective issue pages.
 
-We recommend you use [the project page](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/1) to explore the stories, because you can do neat things like sort, filter, or group by various attributes. In particular, it's useful to see the stories grouped by [persona](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2) or [SOW line item](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/3).
+**This document is a snapshot of the stories as they existed at the time the snapshot was taken.** We recommend you use [the project page](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/1) to explore the stories, because you can do neat things like sort, filter, or group by various attributes. In particular, it's useful to see the stories grouped by [persona](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2) or [SOW line item](https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/3).
 
 - All user stories: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/1
 - Grouped by **persona**: https://github.com/orgs/PhilanthropyDataCommons/projects/4/views/2
@@ -29,8 +29,6 @@ We recommend you use [the project page](https://github.com/orgs/PhilanthropyData
 | Rita | Researcher |
 
 # User Stories
-
-_Exported to Markdown on 2023-09-26._
 
 | Story | Issue | Phase | Phase 2 SOW Line Item |
 | :---- | :---- | :---- | :-------------------- |
